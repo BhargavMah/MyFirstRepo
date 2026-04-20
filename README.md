@@ -1,2 +1,2 @@
-# MyFirstRepo
-Software Engineering Lab Assignment
+# MyFirstRepo 
+This is my first GitHub repository 
